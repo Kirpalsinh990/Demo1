@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        #result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f0fdf4;
+            border-radius: 8px;
+            display: none;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td, th {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Result System</h2>
+
+    <label>Student Name</label>
+    <input type="text" id="name" placeholder="Enter student name">
+
+    <label>Roll Number</label>
+    <input type="text" id="roll" placeholder="Enter roll number">
+
+    <h3>Enter Subject Marks</h3>
+
+    <input type="number" id="english" placeholder="English Marks">
+    <input type="number" id="maths" placeholder="Maths Marks">
+    <input type="number" id="science" placeholder="Science Marks">
+    <input type="number" id="computer" placeholder="Computer Marks">
+    <input type="number" id="gujarati" placeholder="Gujarati Marks">
+
+    <button onclick="calculateResult()">
+        Generate Result
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script>
+
+function calculateResult() {
+
+    let name = document.getElementById("name").value.trim();
+    let roll = document.getElementById("roll").value.trim();
+
+    let english = Number(document.getElementById("english").value);
+    let maths = Number(document.getElementById("maths").value);
+    let science = Number(document.getElementById("science").value);
+    let computer = Number(document.getElementById("computer").value);
+    let gujarati = Number(document.getElementById("gujarati").value);
+
+    let marks = [english, maths, science, computer, gujarati];
+
+    if (name === "" || roll === "") {
+        alert("Please enter student details");
+        return;
+    }
+
+    for (let mark of marks) {
+        if (mark < 0 || mark > 100 ||
+            document.querySelectorAll("input[type=number]")[marks.indexOf(mark)].value === "") {
+            alert("Please enter valid marks between 0 and 100");
+            return;
+        }
+    }
+
+    let total = english + maths + science + computer + gujarati;
+
+    let percentage = total / 5;
+
+    let grade;
+
+    if (percentage >= 90) {
+        grade = "A+";
+    }
+    else if (percentage >= 80) {
+        grade = "A";
+    }
+    else if (percentage >= 70) {
+        grade = "B";
+    }
+    else if (percentage >= 60) {
+        grade = "C";
+    }
+    else if (percentage >= 50) {
+        grade = "D";
+    }
+    else {
+        grade = "F";
+    }
+
+    let status = marks.every(mark => mark >= 35)
+        ? "PASS"
+        : "FAIL";
+
+    let result = document.getElementById("result");
+
+    result.style.display = "block";
+
+    result.innerHTML = `
+        <h3>Student Result</h3>
+
+        <p><b>Name:</b> ${name}</p>
+        <p><b>Roll Number:</b> ${roll}</p>
+
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr><td>English</td><td>${english}</td></tr>
+            <tr><td>Maths</td><td>${maths}</td></tr>
+            <tr><td>Science</td><td>${science}</td></tr>
+            <tr><td>Computer</td><td>${computer}</td></tr>
+            <tr><td>Gujarati</td><td>${gujarati}</td></tr>
+        </table>
+
+        <h3>Total: ${total}/500</h3>
+        <h3>Percentage: ${percentage.toFixed(2)}%</h3>
+        <h3>Grade: ${grade}</h3>
+        <h3>Status: ${status}</h3>
+
+        <button onclick="window.print()">
+            Print Result
+        </button>
+    `;
+}
+
+</script>
+
+</body>
+</html>

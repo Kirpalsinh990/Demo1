@@ -1,0 +1,47 @@
+1 =  Voting Eligibility
+Take a person's age. If age is 18 or above, print "Eligible to vote".
+
+2 = Pass or Fail
+Take marks. If marks are 35 or above, print "Pass", otherwise "Fail"
+
+3 = Find the Greater Number
+Take two numbers and print the greater number.
+4 = Find the Smallest Number
+Ta1. Positive, Negative or Zero
+Take a number and check whether it is positive, negative, or zero.
+5=. Even or Odd
+Check whether a given number is even or odd.
+6=. Temperature Checker
+Below 15: Cold
+15–25: Normal
+Above 25: Hot
+7=. Divisibility Checker
+Check whether a number is divisible by both 5 and 11.
+8=Leap Year Checker
+9= Number Range Checker
+Check whether a number is between 1 and 100.
+ 10=Triangle Validator
+Take three angles and check whether they can form a valid triangle. (Their sum must be 180 and each angle must be positive.)
+11=. Electricity Bill Calculator
+First 100 units: ₹5/unit
+Next 100 units: ₹7/unit
+Above 200 units: ₹10/unit
+12=. Employee Bonus Calculator
+Experience above 10 years: 20% bonus
+Experience above 5 years: 10% bonus
+Otherwise: 5% bonus
+13=. Shopping Discount
+Purchase above ₹5000: 20% discount
+Above ₹3000: 10% discount
+Above ₹1000: 5% discount
+Otherwise: No discount
+14=Employee Attendance System
+Check-in before 9:30 AM: On Time.
+After 9:30 AM: Late.
+No check-in: Absent.
+If approved leave exists: On Leave.
+15= Password Strength Checker
+Less than 8 characters: Weak.
+At least 8 characters: Medium.
+At least 8 characters with uppercase, lowercase, number and special character: Strong.
+16=student grade

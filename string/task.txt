@@ -1,0 +1,30 @@
+1. Reverse a string.
+2. Check whether a string is palindrome.
+3. Count total characters in a string.
+4. Count vowels and consonants.
+5. Convert lowercase to uppercase.
+6. Convert uppercase to lowercase.
+7. Count spaces in a string.
+8. Remove all spaces from a string.
+9. Find the first and last character.
+10. Toggle the case of each character.
+11. Count the number of words in a string.
+12. Reverse each word in a sentence.
+13. Reverse the order of words in a sentence.
+14. Find the longest word in a sentence.
+15. Find the shortest word in a sentence.
+16. Count the frequency of each character.
+17. Find the first non-repeating character.
+18. Find the first repeating character.
+19. Remove duplicate characters.
+20. Check whether two strings are anagrams.
+21. Find the most frequent character.
+22. Find the least frequent character.
+23. Find all occurrences of a character.
+24. Find common characters between two strings.
+25. Check whether a string contains another string.
+26. Check whether two strings are equal without using ===.
+27. Find the longest common prefix.
+28. Check whether one string is a rotation of another.
+29. Find the number of occurrences of a substring.
+30. Compress a string.
